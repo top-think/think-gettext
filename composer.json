@@ -1,0 +1,54 @@
+{
+    "name": "topthink/think-gettext",
+    "description": "Gettext style i18n for ThinkPHP: translate(), extract POT from PHP sources, compile PO to PHP arrays",
+    "type": "library",
+    "license": "Apache-2.0",
+    "keywords": [
+        "thinkphp",
+        "gettext",
+        "i18n",
+        "translation"
+    ],
+    "authors": [
+        {
+            "name": "麦当苗儿",
+            "email": "zuojiazi@topthink.net"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "ext-mbstring": "*",
+        "gettext/gettext": "^5.7",
+        "nikic/php-parser": "^5.0",
+        "topthink/framework": "^8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "think\\gettext\\": "src/"
+        },
+        "files": [
+            "src/helper.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "think\\gettext\\tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "think": {
+            "services": [
+                "think\\gettext\\Service"
+            ],
+            "config": {
+                "gettext": "src/config.php"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

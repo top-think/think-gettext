@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgctxt "plan"
+msgid "Free"
+msgstr "体验版"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Same as source"
+msgstr "Same as source"
+
+msgid "%d member"
+msgid_plural "%d members"
+msgstr[0] "%d 位成员"
+
+msgid "Untranslated"
+msgstr ""
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] ""
+
+#, fuzzy
+msgid "Fuzzy"
+msgstr "模糊"
+
+#~ msgid "Obsolete"
+#~ msgstr "废弃"
